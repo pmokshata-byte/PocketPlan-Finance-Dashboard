@@ -15,11 +15,9 @@ A personal finance dashboard built with Python and Streamlit. Track income and e
 
 ## Dashboard preview
 
-Add a screenshot of the dashboard here after capturing it with fictional data. Save it as `docs/dashboard.png`, then replace this paragraph with:
 
-```markdown
-![PocketPlan dashboard](docs/dashboard.png)
-```
+![PocketPlan dashboard](dashboard.png)
+
 
 ## Run locally
 
